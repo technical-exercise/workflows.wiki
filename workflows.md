@@ -52,7 +52,7 @@
   - When a comment is made on the site, everyone except the person who
     has made the comment is notified by email
 
-  - Sometimes the GlobaLeaks will send automated messagess, for example
+  - Sometimes the GlobaLeaks will send automated messages, for example
     when a submission is about to expire
 
 # Delete a submission
