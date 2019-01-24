@@ -7,15 +7,15 @@
 
   - We can't decide to communicate with whistleblowers
 
-  - We build a case, or write a journalist text based on leaked
+  - We build a case, or write a journalistic text based on leaked
     materials outside of GlobaLeaks
 
   - A whistleblower's submission may be *exported* outside of GlobaLeaks
     and onto a recipient's computer for further work
 
   - Submissions are exported as zip files that include the comments that
-    have been made on the submission, and the files that the files that
-    the whistleblower has sent
+    have been made on the submission, and the files that the
+    whistleblower has sent
 
 # Communicate with whistleblower
 
@@ -28,7 +28,7 @@
     whistleblower via GlobaLeaks are no longer possible
 
   - Depending on context, it may be worth proposing communications
-    outside of GlobaLeaks, via email or secure chat channels
+    outside of GlobaLeaks, via encrypted email or secure chat channels
 
 # Communicate among ourselves
 
