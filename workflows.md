@@ -7,8 +7,8 @@
 
   - We can't decide to communicate with whistleblowers
 
-  - We build a case, or write a journalistic text based on leaked
-    materials outside of GlobaLeaks
+  - It's outside of GlobaLeaks that we build a case, or write a
+    journalistic text based on leaked materials
 
   - A whistleblower's submission may be *exported* outside of GlobaLeaks
     and onto a recipient's computer for further work
@@ -52,12 +52,18 @@
   - When a comment is made on the site, everyone except the person who
     has made the comment is notified by email
 
-  - Sometimes the GlobaLeaks will send automated messages, for example
-    when a submission is about to expire
+  - Sometimes GlobaLeaks will send automated messages, for example when
+    a submission is about to expire
 
 # Delete a submission
 
-  - By default all submissions have an expiration date of 15 days
+  - By default all submissions have an expiration date of 15 days.
+    Submissions are automatically deleted by the system on their
+    expiration date.
+
+  - If need be, a submission's expiration date may be extended
+
+  - Any recipient has the ability to delete a submission
 
   - Deletion of a submission is not to be taken lightly
 
